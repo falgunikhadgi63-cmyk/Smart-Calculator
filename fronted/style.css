@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #090019, #171044, #071b35);
+}
+
+.calculator {
+    width: 350px;
+    padding: 28px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 0 35px rgba(120, 50, 255, 0.35);
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 27px;
+}
+
+p {
+    color: #bcb5df;
+    text-align: center;
+    margin: 10px 0 22px;
+}
+
+#display {
+    width: 100%;
+    height: 70px;
+    margin-bottom: 20px;
+    border: 1px solid #8b5cf6;
+    border-radius: 12px;
+    background: #100b29;
+    color: white;
+    font-size: 30px;
+    text-align: right;
+    padding: 12px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 55px;
+    border: none;
+    border-radius: 12px;
+    background: #292044;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #6542b9;
+    transform: scale(1.05);
+}
+
+.operator {
+    background: #673de6;
+}
+
+.equal {
+    background: linear-gradient(135deg, #8b5cf6, #2563eb);
+    grid-column: span 2;
+}
+
+.history-section {
+    margin-top: 25px;
+    padding: 15px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 15px;
+    color: white;
+}
+
+.history-section h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.history-section button {
+    padding: 10px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background: #6554d9;
+    color: white;
+    cursor: pointer;
+}
+
+#historyList {
+    margin-top: 15px;
+    max-height: 180px;
+    overflow-y: auto;
+}
+/* Theme Button */
+#themeToggle {
+    padding: 10px 16px;
+    margin: 12px 0;
+    border: none;
+    border-radius: 10px;
+    background: #6554d9;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Light Theme */
+body.light-theme {
+    background: linear-gradient(135deg, #e8edff, #f5eaff);
+    color: #222;
+}
+
+body.light-theme .calculator {
+    background: rgba(255, 255, 255, 0.85);
+    color: #222;
+    border: 1px solid #ccc;
+}
+
+body.light-theme #display {
+    background: white;
+    color: #222;
+    border: 1px solid #aaa;
+}
+
+body.light-theme .history-section {
+    background: rgba(255, 255, 255, 0.8);
+    color: #222;
+}
+
+body.light-theme .buttons button {
+    color: #222;
+    background: #e5e7f5;
+}
+
+body.light-theme .buttons button.operator,
+body.light-theme .buttons button.equal {
+    color: white;
+    background: #6554d9;
+}
